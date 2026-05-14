@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What is backpropagation and how does it work in neural networks?",
+    "ground_truth": "Backpropagation is the process used to train neural networks by adjusting weights and biases to minimize a loss function. During forward propagation, input data flows through the network to produce predictions. During backpropagation, the gradient of the loss with respect to each weight is calculated using the chain rule of calculus, and weights are updated using an optimization algorithm such as gradient descent."
+  },
+  {
+    "id": 2,
+    "question": "What is the difference between classification and regression in supervised learning?",
+    "ground_truth": "In classification, the target variable is categorical and the model assigns inputs to predefined classes (e.g., spam detection, image recognition). In regression, the target variable is continuous and the model predicts a numerical value (e.g., predicting house prices, forecasting stock prices)."
+  },
+  {
+    "id": 3,
+    "question": "How does K-Means clustering work?",
+    "ground_truth": "K-Means partitions data into K clusters by iteratively assigning points to the nearest cluster centroid and updating centroids based on the mean of assigned points. It requires specifying K in advance, which can be determined using the elbow method or silhouette analysis. A key limitation is that it assumes clusters are spherical and equally sized."
+  },
+  {
+    "id": 4,
+    "question": "What is the Transformer architecture and why was it important for NLP?",
+    "ground_truth": "The Transformer architecture, introduced in the 2017 paper 'Attention Is All You Need', uses a self-attention mechanism that allows each word in a sequence to attend to every other word, capturing long-range dependencies more effectively than recurrent architectures. The key innovation is the scaled dot-product attention mechanism."
+  },
+  {
+    "id": 5,
+    "question": "What is Q-Learning in reinforcement learning?",
+    "ground_truth": "Q-Learning is a model-free reinforcement learning algorithm that learns a Q-function estimating the expected cumulative reward for taking an action in a state and following the optimal policy. The Q-value is updated using the Bellman equation. Q-Learning is guaranteed to converge to the optimal policy given sufficient exploration and appropriate learning rate decay."
+  },
+  {
+    "id": 6,
+    "question": "What are CNNs and what are they used for?",
+    "ground_truth": "Convolutional Neural Networks (CNNs) are deep learning architectures designed for processing grid-like data, particularly images. They consist of convolutional layers (applying learnable filters to detect patterns), pooling layers (reducing spatial dimensions), and fully connected layers. Popular architectures include LeNet-5, AlexNet, VGGNet, ResNet, and EfficientNet."
+  },
+  {
+    "id": 7,
+    "question": "What is the F1 score and when is it useful?",
+    "ground_truth": "The F1 score is the harmonic mean of precision and recall, calculated as 2 * (precision * recall) / (precision + recall). It provides a single metric that balances both precision and recall, ranging from 0 to 1. It is useful when you need to find an optimal balance between precision and recall."
+  },
+  {
+    "id": 8,
+    "question": "How does the Adam optimizer work?",
+    "ground_truth": "Adam (Adaptive Moment Estimation) combines momentum and RMSprop by maintaining exponentially decaying moving averages of both the first moment (mean) and second moment (uncentered variance) of gradients. These moment estimates are bias-corrected and used to adapt the learning rate for each parameter individually. Default hyperparameters are learning rate 0.001, beta1 0.9, beta2 0.999, epsilon 1e-8."
+  },
+  {
+    "id": 9,
+    "question": "What is the difference between LSTM and standard RNN?",
+    "ground_truth": "Standard RNNs suffer from the vanishing gradient problem, making it difficult to learn long-range dependencies. LSTMs address this by introducing a memory cell with three gates: the input gate (controlling what new information to store), the forget gate (controlling what information to discard), and the output gate (controlling what information to output). These gates use sigmoid activation functions."
+  },
+  {
+    "id": 10,
+    "question": "What is cross-validation and why is it used?",
+    "ground_truth": "Cross-validation is a technique for robustly estimating model performance. K-Fold cross-validation divides data into K equal folds, trains on K-1 folds, evaluates on the remaining fold, and repeats K times. The final metric is the average across all folds. Stratified K-Fold maintains class distribution in each fold, important for imbalanced datasets."
+  }
+]

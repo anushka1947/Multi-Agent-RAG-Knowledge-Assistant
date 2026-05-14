@@ -1,0 +1,21 @@
+Model Evaluation: Measuring Machine Learning Performance
+
+Model evaluation is the process of assessing how well a machine learning model performs on unseen data. Proper evaluation is essential for selecting the best model, tuning hyperparameters, and ensuring that a model will generalize well to new data in production. Different evaluation metrics are appropriate for different types of tasks and business requirements.
+
+For classification tasks, the most common metrics are:
+
+Accuracy: The proportion of correctly classified instances out of all instances. While intuitive, accuracy can be misleading for imbalanced datasets where one class dominates. For example, in a dataset where 95% of emails are not spam, a model that always predicts "not spam" achieves 95% accuracy but is completely useless for spam detection.
+
+Precision: The proportion of true positive predictions out of all positive predictions. Precision answers the question, "Of all instances the model predicted as positive, how many were actually positive?" High precision is important when the cost of false positives is high, such as in spam filtering (marking legitimate email as spam).
+
+Recall (Sensitivity): The proportion of true positive predictions out of all actual positive instances. Recall answers the question, "Of all actual positive instances, how many did the model correctly identify?" High recall is important when the cost of false negatives is high, such as in disease detection (missing a positive case).
+
+F1 Score: The harmonic mean of precision and recall, calculated as 2 * (precision * recall) / (precision + recall). The F1 score provides a single metric that balances both precision and recall, making it useful when you need to find an optimal balance between the two. The F1 score ranges from 0 to 1, with 1 being perfect precision and recall.
+
+Confusion Matrix: A table that shows the counts of true positives, true negatives, false positives, and false negatives. The confusion matrix provides a complete picture of classification performance and is the basis for computing precision, recall, and other metrics.
+
+ROC Curve and AUC: The Receiver Operating Characteristic (ROC) curve plots the true positive rate against the false positive rate at various classification thresholds. The Area Under the Curve (AUC) summarizes the ROC curve as a single number between 0 and 1, where 1 indicates perfect classification and 0.5 indicates random guessing. AUC is useful for comparing models independently of the chosen classification threshold.
+
+For regression tasks, common metrics include Mean Squared Error (MSE), Root Mean Squared Error (RMSE), Mean Absolute Error (MAE), and R-squared (R²). MSE penalizes large errors more heavily due to squaring, while MAE treats all errors equally. R-squared measures the proportion of variance in the dependent variable that is explained by the model, ranging from 0 to 1.
+
+Cross-validation is a technique for robustly estimating model performance. K-Fold cross-validation divides the data into K equal folds, trains the model on K-1 folds, and evaluates it on the remaining fold, repeating this process K times. The final performance metric is the average across all folds. Stratified K-Fold ensures that each fold maintains the same class distribution as the full dataset, which is important for imbalanced datasets. Leave-One-Out cross-validation (LOOCV) is a special case where K equals the number of samples, providing the least biased estimate but at high computational cost.

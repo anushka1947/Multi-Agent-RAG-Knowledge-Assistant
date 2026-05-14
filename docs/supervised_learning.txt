@@ -1,0 +1,19 @@
+Supervised Learning: Concepts and Algorithms
+
+Supervised learning is a category of machine learning where models are trained on labeled data, meaning each training example includes both input features and a corresponding target output. The goal is for the model to learn a mapping function from inputs to outputs so that it can make accurate predictions on new, unseen data.
+
+There are two primary types of supervised learning tasks: classification and regression. In classification, the target variable is categorical, and the model assigns inputs to predefined classes. Examples include email spam detection (spam or not spam), image recognition (cat, dog, bird), and medical diagnosis (disease present or absent). In regression, the target variable is continuous, and the model predicts a numerical value. Examples include predicting house prices based on features like square footage and location, forecasting stock prices, and estimating a person's age from a photograph.
+
+Common supervised learning algorithms include:
+
+Linear Regression: Models the relationship between a dependent variable and one or more independent variables by fitting a linear equation. It minimizes the sum of squared residuals between predicted and actual values. The ordinary least squares (OLS) method is the most common approach for finding the best-fit line.
+
+Logistic Regression: Despite its name, this is a classification algorithm. It uses the logistic (sigmoid) function to model the probability that an input belongs to a particular class. It is widely used for binary classification problems and can be extended to multiclass problems using one-vs-rest or multinomial approaches.
+
+Decision Trees: These models create a tree-like structure where internal nodes represent feature tests, branches represent outcomes, and leaf nodes represent class labels or regression values. Decision trees are easy to interpret but can overfit training data if not properly pruned.
+
+Random Forests: An ensemble method that builds multiple decision trees on random subsets of the data and features, then aggregates their predictions through voting (classification) or averaging (regression). Random forests reduce overfitting compared to individual decision trees and generally provide better predictive accuracy.
+
+Support Vector Machines (SVM): These find the optimal hyperplane that maximizes the margin between classes in the feature space. SVMs can handle non-linear boundaries using kernel functions such as the radial basis function (RBF) kernel. They are effective in high-dimensional spaces and are particularly useful when the number of features exceeds the number of samples.
+
+The bias-variance tradeoff is a fundamental concept in supervised learning. Bias refers to errors from oversimplified models that fail to capture underlying patterns (underfitting). Variance refers to errors from overly complex models that capture noise in the training data (overfitting). The goal is to find a model complexity that minimizes total error by balancing bias and variance.

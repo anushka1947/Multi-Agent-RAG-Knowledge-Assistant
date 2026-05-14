@@ -1,0 +1,17 @@
+Unsupervised Learning: Discovering Hidden Patterns
+
+Unsupervised learning is a branch of machine learning where models are trained on data without labeled outputs. Instead of learning a mapping from inputs to known targets, unsupervised learning algorithms identify hidden patterns, structures, or groupings within the data. This makes unsupervised learning particularly valuable for exploratory data analysis and feature discovery.
+
+The two most common types of unsupervised learning are clustering and dimensionality reduction.
+
+Clustering algorithms group similar data points together based on some measure of similarity or distance. The most widely used clustering algorithm is K-Means, which partitions data into K clusters by iteratively assigning points to the nearest cluster centroid and updating centroids based on the mean of assigned points. K-Means requires specifying the number of clusters K in advance, which can be determined using methods like the elbow method or silhouette analysis. A key limitation of K-Means is that it assumes clusters are spherical and equally sized, which may not hold in practice.
+
+Hierarchical clustering builds a tree-like structure (dendrogram) of nested clusters. It can be agglomerative (bottom-up), starting with each point as its own cluster and merging the most similar pairs, or divisive (top-down), starting with one cluster and splitting it. Hierarchical clustering does not require specifying K in advance and provides a visualization of cluster relationships at different scales.
+
+DBSCAN (Density-Based Spatial Clustering of Applications with Noise) groups points that are closely packed together and marks points in low-density regions as outliers. Unlike K-Means, DBSCAN can find clusters of arbitrary shape and does not require specifying the number of clusters. It requires two parameters: epsilon (the maximum distance between two points to be considered neighbors) and min_samples (the minimum number of points to form a dense region).
+
+Dimensionality reduction techniques reduce the number of features while preserving as much information as possible. Principal Component Analysis (PCA) is the most popular method. PCA finds the directions (principal components) along which the data varies the most and projects the data onto these directions. The first principal component captures the maximum variance, the second captures the maximum remaining variance orthogonal to the first, and so on. PCA is useful for visualization, noise reduction, and speeding up subsequent machine learning algorithms.
+
+t-SNE (t-distributed Stochastic Neighbor Embedding) is another dimensionality reduction technique specifically designed for visualization. It maps high-dimensional data to two or three dimensions while preserving local neighborhood relationships. t-SNE is particularly effective at revealing cluster structures in high-dimensional data but is computationally expensive and non-deterministic.
+
+Autoencoders are neural network-based approaches to unsupervised learning. They consist of an encoder that compresses input data into a lower-dimensional representation (latent space) and a decoder that reconstructs the original data from this representation. Autoencoders learn efficient data encodings and can be used for dimensionality reduction, denoising, and anomaly detection.

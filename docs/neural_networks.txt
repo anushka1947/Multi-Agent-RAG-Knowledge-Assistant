@@ -1,0 +1,13 @@
+Neural Networks: Foundations and Architecture
+
+Neural networks are computational models inspired by the biological structure of the human brain. They consist of interconnected layers of artificial neurons, or nodes, that process information in a manner analogous to biological synapses. A neural network typically comprises three types of layers: an input layer, one or more hidden layers, and an output layer.
+
+The input layer receives raw data, such as pixel values in an image or numerical features in a dataset. Each input neuron corresponds to a single feature of the input data. The hidden layers perform transformations on the input data through weighted connections. Each neuron in a hidden layer computes a weighted sum of its inputs, adds a bias term, and then applies a non-linear activation function. Common activation functions include the Rectified Linear Unit (ReLU), which outputs the maximum of zero and the input value, the sigmoid function, which squashes values into a range between 0 and 1, and the hyperbolic tangent (tanh), which maps values to a range between -1 and 1.
+
+The output layer produces the final result of the network. For classification tasks, a softmax activation function is often used to produce probability distributions across classes. For regression tasks, the output layer typically uses a linear activation function.
+
+Training a neural network involves a process called backpropagation, which adjusts the weights and biases of connections to minimize a loss function. The loss function quantifies the difference between the network's predictions and the actual target values. During forward propagation, input data flows through the network to produce predictions. During backpropagation, the gradient of the loss with respect to each weight is calculated using the chain rule of calculus, and the weights are updated using an optimization algorithm such as gradient descent.
+
+The universal approximation theorem states that a feedforward neural network with a single hidden layer containing a finite number of neurons can approximate any continuous function on compact subsets of R^n, given appropriate activation functions. This theoretical result underpins the power and versatility of neural networks as function approximators.
+
+Key hyperparameters in neural network design include the number of hidden layers, the number of neurons per layer, the choice of activation function, the learning rate, and the batch size used during training. Selecting appropriate hyperparameters is crucial for achieving good performance and avoiding problems such as overfitting or underfitting.
